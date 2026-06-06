@@ -1,0 +1,2 @@
+# No runtime dependencies are required. The chatbot uses the Python standard library.
+# Optional: set OPENAI_API_KEY and install openai separately if you adapt app/rag.py for hosted generation.
